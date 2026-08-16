@@ -1,0 +1,34 @@
+# --- Dependencies ---
+node_modules/
+
+# --- Build output ---
+# NOTE: docs/ is intentionally COMMITTED — it is the GitHub Pages site.
+# Only the throwaway dist/ output is ignored.
+dist/
+dist-ssr/
+
+# --- Vite / TypeScript caches ---
+.vite/
+node_modules/.vite/
+*.tsbuildinfo
+
+# --- Local env / secrets (never commit these) ---
+.env
+.env.*
+!.env.example
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Editor / OS cruft ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+*.local
